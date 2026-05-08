@@ -1,38 +1,23 @@
 "use client";
 
 import { useState, useEffect, useRef } from "react";
-import Image from "next/image";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { CaretDownIcon } from "@phosphor-icons/react/dist/ssr";
 import { Menu, X  } from "lucide-react";
 import { Button } from "../ui/button";
 
-const navlinks = [
-  { name: "Home", link: "/" },
-  { name: "Capabilities", link: "/capabilities", hasDropdown: true },
-  { name: "Solutions", link: "/solutions", hasDropdown: true },
-  { name: "Project Experience", link: "/projects" },
-  { name: "Engagement Models", link: "/engagement-models" },
-  { name: "About", link: "/about" },
-  { name: "Contact", link: "/contact" },
+const navlinks: { name: string; link: string; hasDropdown?: boolean }[] = [
+  { name: "How it works", link: "/how-it-works" },
+  { name: "Testimonials", link: "/testimonials" },
+  { name: "Pricing", link: "/pricing" },
 ];
 
-const capabilityItems = [
-  { name: "Agentic AI & Automation", link: "/capabilities#agentic-ai-automation" },
-  { name: "AI & Data", link: "/capabilities#ai-data" },
-  { name: "Product Engineering", link: "/capabilities#product-engineering" },
-  { name: "Cloud Infrastructure", link: "/capabilities#cloud-infrastructure" },
-  { name: "Blockchain & Digital Assets", link: "/capabilities#blockchain-digital-assets" },
-];
-
-const solutionItems = [
-  { name: "Fintech & Regulated Systems", link: "/solutions#fintech-regulated-systems" },
-  { name: "Real Estate & Proptech", link: "/solutions#real-estate-proptech" },
-  { name: "Government & Public Sector", link: "/solutions#government-public-sector" },
-  { name: "Investment & Capital Workflow", link: "/solutions#investment-capital-workflow-platforms" },
-];
+const capabilityItems: { name: string; link: string }[] = [];
+const solutionItems: { name: string; link: string }[] = [];
 
 export const Navbar = () => {
+  const router = useRouter();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [mounted, setMounted] = useState(false);
   const [openDropdown, setOpenDropdown] = useState<string | null>(null);
@@ -61,14 +46,7 @@ export const Navbar = () => {
           href="/"
           className="absolute left-1/2 flex -translate-x-1/2 items-center gap-2 font-semibold lg:static lg:translate-x-0"
         >
-          <Image
-            src="/logo.jpg"
-            height={28}
-            width={28}
-            alt="logo"
-            className="rounded-sm"
-          />
-          <span>Valstrand</span>
+          <span>Pioneer</span>
         </Link>
         
         <div ref={dropdownRef} className="hidden lg:flex lg:items-center lg:gap-8">
@@ -126,7 +104,7 @@ export const Navbar = () => {
         >
           {mobileOpen ? <X size={24} /> : <Menu size={24} />}
         </button>
-        <Button>Book now</Button>
+        <Button onClick={() => router.push("/contact")}>Book a call</Button>
       </div>
 
       {mobileOpen && (

@@ -5,12 +5,12 @@ import Link from "next/link";
 import { LinkedinLogo, TwitterLogo, GithubLogo } from "@phosphor-icons/react/dist/ssr";
 
 const footerLinks = [
-  { name: "Capabilities", link: "/capabilities" },
-  { name: "Solutions", link: "/solutions" },
-  { name: "Project Experience", link: "/projects" },
-  { name: "Engagement Models", link: "/engagement-models" },
-  { name: "About", link: "/about" },
-  { name: "Contact", link: "/contact" },
+  { name: "How it works", link: "#how-it-works" },
+  { name: "Testimonials", link: "#testimonials" },
+  { name: "Pricing", link: "#pricing" },
+  { name: "Book a call", link: "#book-a-call" },
+  { name: "Privacy Policy", link: "/privacy" },
+  { name: "Terms", link: "/terms" },
 ];
 
 const socialLinks = [
@@ -26,17 +26,10 @@ export const Footer = () => {
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-4">
           <div className="flex flex-col gap-4">
             <Link href="/" className="flex items-center gap-2 font-semibold">
-              <Image
-                src="/logo.jpg"
-                height={28}
-                width={28}
-                alt="logo"
-                className="rounded-sm"
-              />
-              <span>Valstrand</span>
+              <span>Pioneer</span>
             </Link>
             <p className="text-sm text-muted-foreground">
-              Technology consulting and product development for complex systems.
+              LinkedIn Reputation Management for Executives.
             </p>
           </div>
           <div>
@@ -56,8 +49,7 @@ export const Footer = () => {
           <div>
             <h3 className="text-sm font-semibold">Contact</h3>
             <div className="mt-4 flex flex-col gap-2 text-sm text-muted-foreground">
-              <span>contact@valstrand.com</span>
-              <span>+1 (555) 123-4567</span>
+              <span>hello@pioneer.com</span>
             </div>
           </div>
           <div>
@@ -76,7 +68,7 @@ export const Footer = () => {
           </div>
         </div>
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t pt-8 text-center text-sm text-muted-foreground sm:flex-row">
-          <span>2024 Valstrand Solutions. All rights reserved.</span>
+          <span>© 2026 Pioneer · LinkedIn Reputation Management for Executives</span>
           <div className="flex gap-6">
             <Link href="/privacy" className="hover:text-foreground">
               Privacy Policy

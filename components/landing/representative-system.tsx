@@ -2,38 +2,38 @@
 
 import Image from "next/image";
 import {
-  Brain,
-  Handshake,
-  UserCircle,
-  Scales,
-  FolderOpen,
-  ChartLine,
+  Megaphone,
+  ChatsCircle,
+  UsersThree,
+  Trophy,
+  Target,
+  ChartLineUp,
 } from "@phosphor-icons/react/dist/ssr";
 
 const tiles = [
   {
-    title: "AI CRM and lead management platforms for real estate",
-    icon: Brain,
+    title: "Inbound pipeline from buyers already searching for you",
+    icon: Target,
   },
   {
-    title: "Deal and investment management platforms",
-    icon: Handshake,
+    title: "Investor and partner attention without cold outreach",
+    icon: Megaphone,
   },
   {
-    title: "Investor onboarding and capital workflow platforms",
-    icon: UserCircle,
+    title: "Top-of-mind authority in your category and industry",
+    icon: Trophy,
   },
   {
-    title: "Lending, KYC, and decision automation systems",
-    icon: Scales,
+    title: "Recruiting reach to candidates who follow your work",
+    icon: UsersThree,
   },
   {
-    title: "Case management and document-heavy workflow systems",
-    icon: FolderOpen,
+    title: "Real conversations with decision-makers in your network",
+    icon: ChatsCircle,
   },
   {
-    title: "Real estate marketplaces and analytics platforms",
-    icon: ChartLine,
+    title: "Compounding follower growth that doesn't reset each month",
+    icon: ChartLineUp,
   },
 ];
 
@@ -43,10 +43,12 @@ export const RespresentativeSystem = () => {
       <div className="mx-auto grid max-w-7xl grid-cols-1 lg:grid-cols-2 lg:gap-20">
         <div className="order-1 flex flex-col justify-center lg:pr-12">
           <h1 className="text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl text-center lg:text-left">
-            Representative Platforms We Help Build
+            What a strong LinkedIn actually unlocks.
           </h1>
           <h2 className="mt-6 text-sm leading-relaxed text-muted-foreground sm:text-base lg:text-lg text-center lg:text-left">
-            Our work spans platform categories where process, coordination, and data integrity matter.
+            We don&apos;t chase vanity metrics. We build presence that translates
+            into pipeline, capital, talent, and authority — the outcomes that
+            actually move your business.
           </h2>
           <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2">
             {tiles.map((tile, idx) => (
@@ -63,7 +65,7 @@ export const RespresentativeSystem = () => {
           </div>
         </div>
         <div className="relative order-2 aspect-square w-full mt-10 lg:mt-0">
-          <Image src="/crm.svg" alt="CRM illustration" fill priority />
+          <Image src="/Wall post-amico.svg" alt="CRM illustration" fill priority />
         </div>
       </div>
     </section>

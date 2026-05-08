@@ -1,21 +1,21 @@
 const proofs = [
   {
     prefix: "",
-    number: 30,
+    number: 50,
     suffix: "+",
-    text: "years combined experience",
+    text: "Executives currently served",
   },
   {
     prefix: "",
-    number: 100,
-    suffix: "+",
-    text: "projects delivered",
+    number: 3.2,
+    suffix: "x",
+    text: "Average follower growth",
   },
   {
-    prefix: "$",
-    number: 50,
-    suffix: "M+",
-    text: "tech initiatives led",
+    prefix: "",
+    number: 4.8,
+    suffix: "★",
+    text: "Average client rating",
   },
 ];
 

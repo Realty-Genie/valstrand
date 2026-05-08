@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import { Playfair_Display, DM_Sans, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { cn } from "@/lib/utils";
-
+import { Navbar } from "@/components/landing/navbar";
+import { Footer } from "@/components/landing/footer";
 const jetbrainsMono = JetBrains_Mono({subsets:['latin'],variable:'--font-mono'});
 
 const playfair = Playfair_Display({
@@ -18,7 +19,7 @@ const dmSans = DM_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "ExecPresence — LinkedIn Reputation for Executives",
+  title: "Pioneer — LinkedIn Reputation for Executives",
   description: "Done-for-you thought leadership, content creation, and audience growth for CEOs & Leaders.",
 };
 
@@ -29,7 +30,11 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={cn(playfair.variable, dmSans.variable, "font-mono", jetbrainsMono.variable)}>
-      <body>{children}</body>
+      <body>
+        <Navbar/>
+        {children}
+        <Footer/>
+      </body>
     </html>
   );
 }

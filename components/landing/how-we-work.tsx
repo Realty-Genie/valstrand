@@ -1,27 +1,27 @@
 "use client";
 
-import { Rocket, Users, Cpu, Handshake } from "@phosphor-icons/react/dist/ssr";
+import { Microphone, Calendar, PencilLine, ChartLineUp } from "@phosphor-icons/react/dist/ssr";
 
 const steps = [
   {
-    icon: Rocket,
-    title: "Rapid MVP Builds",
-    description: "Ship fast with focused prototypes that validate your core hypothesis before scaling.",
+    icon: Microphone,
+    title: "01 — Onboarding & voice capture",
+    description: "A 45-minute session where we extract your story, expertise, opinions, and goals. We build a voice profile so everything sounds like you — not a generic executive.",
   },
   {
-    icon: Users,
-    title: "End-to-End Development",
-    description: "Full-cycle product development from concept to production deployment.",
+    icon: Calendar,
+    title: "02 — Strategy & content calendar",
+    description: "Your dedicated strategist builds a 30-day content plan around your goals — pipeline, recruiting, fundraising, or industry authority.",
   },
   {
-    icon: Cpu,
-    title: "AI Transformation",
-    description: "Integrate intelligent automation and LLM-powered workflows into existing systems.",
+    icon: PencilLine,
+    title: "03 — Content creation & your approval",
+    description: "We write and queue everything. You review in under 30 minutes, approve with one click, and we handle publishing, engagement, and replies daily.",
   },
   {
-    icon: Handshake,
-    title: "Long-Term Partnerships",
-    description: "Ongoing engineering support, iteration, and platform evolution over time.",
+    icon: ChartLineUp,
+    title: "04 — Grow, iterate, compound",
+    description: "Monthly performance reviews and strategy refinement. Your audience and authority compound with every month you're active.",
   },
 ];
 
@@ -31,12 +31,11 @@ export const HowWeWork = () => {
       <div className="mx-auto max-w-7xl px-4 py-24 sm:px-6">
         <div className="text-center">
           <h1 className="text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl">
-            From MVP to Long-Term Platform Evolution
+            How it works
           </h1>
           <h2 className="mt-6 max-w-2xl mx-auto text-sm leading-relaxed text-muted-foreground sm:text-base lg:text-lg">
-            Valstrand supports clients across rapid MVP builds, end-to-end
-            development, dedicated teams, AI transformation initiatives,
-            and long-term engineering partnerships.
+            Four steps from kickoff to compounding presence — designed so the
+            only thing on your calendar is a 30-minute weekly approval.
           </h2>
         </div>
         <div className="mt-16 grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">

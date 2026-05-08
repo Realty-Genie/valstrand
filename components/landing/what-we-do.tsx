@@ -1,26 +1,25 @@
 "use client";
 
-import Image from "next/image";
-import { Brain, Code, Cloud } from "@phosphor-icons/react/dist/ssr";
+import { Article, ChatCircle, UsersThree } from "@phosphor-icons/react/dist/ssr";
 
 const cards = [
   {
-    title: "Agentic AI & Automation",
+    title: "Thought Leadership Content",
     description:
-      "Autonomous agents, LLM-powered workflows, copilots, decision support, and document intelligence.",
-    icon: Brain,
+      "Weekly long-form posts rooted in your expertise. Written to position you as the go-to voice in your industry, not generic executive filler.",
+    icon: Article,
   },
   {
-    title: "Product Engineering",
+    title: "Audience Engagement",
     description:
-      "Enterprise portals, SaaS products, internal tools, and multi-role operational systems.",
-    icon: Code,
+      "Meaningful replies, proactive commenting, and strategic connection requests. We build real relationships at scale, every day.",
+    icon: ChatCircle,
   },
   {
-    title: "Cloud Platforms",
+    title: "Audience Building",
     description:
-      "AWS, Azure, GCP, DevOps, deployment, and scalable infrastructure.",
-    icon: Cloud,
+      "Targeted follower growth to expand your network with the right people — investors, clients, partners, top talent.",
+    icon: UsersThree,
   },
 ];
 
@@ -30,7 +29,7 @@ export const WhatWeDo = () => {
       <div className="mx-auto grid max-w-7xl grid-cols-1 lg:grid-cols-1 lg:gap-16 lg:px-4 lg:py-24 sm:px-6">
         <div className="flex flex-col justify-center items-center lg:items-start order-1 lg:order-1 lg:pr-8">
           <h1 className="text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl text-center leading-tight break-words">
-            From AI Workflows to Enterprise Platforms
+            Your full-service LinkedIn engine
           </h1>
           <div className="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {cards.map((card, idx) => (
